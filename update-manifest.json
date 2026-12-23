@@ -1,11 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "releaseTitle": "רש״י חי 1.1.0",
-  "releaseNotes": "הערות רש״י מופיעות תוך כדי ההאזנה, והתמלול ממשיך בזמן הכנתן.",
-  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.1.0/RashiLive-v1.1.0.apk",
-  "apkFileName": "RashiLive-v1.1.0.apk",
-  "sha256": "9b44e79f47621269c2345c9df7272a287da016ef75ccfb615423ee86c3efe9aa",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "releaseTitle": "רש״י חי 1.1.1",
+  "releaseNotes": "יותר הסברים לביטויים ומונחים בזמן ההאזנה, גם כשהתמלול מגיע במקטעים קצרים.",
+  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.1.1/RashiLive-v1.1.1.2.apk",
+  "apkFileName": "RashiLive-v1.1.1.2.apk",
+  "sha256": "71843026ae933873358a5955254ef3edd5aff521d4bf688e5b99cb68b53e5c19",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-23T19:55:00Z"
+  "publishedAt": "2026-12-23T21:00:02Z"
 }
