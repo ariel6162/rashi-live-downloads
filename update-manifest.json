@@ -1,11 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "releaseTitle": "רש״י חי 1.0.0",
-  "releaseNotes": "First Android release. Android 8.0 or later.",
-  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.0.0/RashiLive-v1.0.0.apk",
-  "apkFileName": "RashiLive-v1.0.0.apk",
-  "sha256": "64267e197ec045b8c80b9ad4064fd4ad17e5ca66101128a923c372134d907ade",
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "releaseTitle": "רש״י חי 1.1.0",
+  "releaseNotes": "הערות רש״י מופיעות תוך כדי ההאזנה, והתמלול ממשיך בזמן הכנתן.",
+  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.1.0/RashiLive-v1.1.0.apk",
+  "apkFileName": "RashiLive-v1.1.0.apk",
+  "sha256": "9b44e79f47621269c2345c9df7272a287da016ef75ccfb615423ee86c3efe9aa",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-23T05:44:48Z"
+  "publishedAt": "2026-12-23T19:55:00Z"
 }
