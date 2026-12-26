@@ -1,11 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "releaseTitle": "רש״י חי 1.1.1",
-  "releaseNotes": "יותר הסברים לביטויים ומונחים בזמן ההאזנה, גם כשהתמלול מגיע במקטעים קצרים.",
-  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.1.1/RashiLive-v1.1.1.2.apk",
-  "apkFileName": "RashiLive-v1.1.1.2.apk",
-  "sha256": "71843026ae933873358a5955254ef3edd5aff521d4bf688e5b99cb68b53e5c19",
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "releaseTitle": "רש״י חי v1.2.0",
+  "releaseNotes": "מודל AI על המכשיר (Gemma 3 1B, הורדה חד־פעמית של כ־555MB בהפעלה הראשונה) מחליט בזמן אמת אילו מושגים מעל הבנת ילד בן עשר ומפרש אותם בעברית פשוטה, תוך כדי השיחה. לקסיקון מורחב של 465 מונחים עם התאמה מורפולוגית נותן הסבר מיידי כגיבוי, עד 3 הסברים למשפט. שימו לב: הגרסה חתומה במפתח חדש, לכן נדרשת הסרה חד־פעמית של הגרסה הישנה והתקנה מחדש מהחנות.",
+  "apkUrl": "https://github.com/ariel6162/rashi-live-downloads/releases/download/v1.2.0/rashi-live-v1.2.0.apk",
+  "apkFileName": "rashi-live-v1.2.0.apk",
   "minAndroidSdk": 26,
-  "publishedAt": "2026-12-23T21:00:02Z"
+  "sha256": "b6e5371478307c264dc8b53e611a3e61d68c56ca23e35bba004b3fb8a61305df",
+  "size": 60717466,
+  "publishedAt": "2026-12-26T15:35:55Z"
 }
